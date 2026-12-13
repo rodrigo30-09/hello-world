@@ -1,18 +1,18 @@
-# \## Oracle SQL
+\# Oracle SQL
 
-# 
 
-# \### Consultas básicas
 
-# 
+\## Consultas básicas
 
-# \- SELECT: Consultar registros.
 
-# \- INSERT: Insertar registros.
 
-# \- UPDATE: Actualizar registros.
+\- SELECT: Consultar registros.
 
-# \- DELETE: Eliminar registros.
+\- INSERT: Insertar registros.
+
+\- UPDATE: Actualizar registros.
+
+\- DELETE: Eliminar registros.
 
 
 
@@ -20,15 +20,17 @@
 
 
 
-##### ```sql
+```sql
 
-##### SELECT \*
+SELECT \*
 
-##### FROM EMPLOYEES;
+FROM EMPLOYEES;
 
-##### ```
+```
 
-##### 
 
-##### Esta consulta permite visualizar todos los empleados.
+
+Esta consulta permite visualizar todos los empleados.
+
+
 
