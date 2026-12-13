@@ -1,0 +1,1 @@
+# Consultas Oracle SQL
